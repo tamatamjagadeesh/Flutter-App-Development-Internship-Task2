@@ -1,17 +1,60 @@
-# layouts
+# Flutter Widget Basics
 
-A new Flutter project.
+This project is created as part of the Flutter Internship Task - Flutter Widget Basics.
 
-## Getting Started
+## 📌 Objective
+The main objective of this task is to learn and understand basic Flutter widgets and UI building concepts.
 
-This project is a starting point for a Flutter application.
+The project covers:
+- Text Widget
+- Container Widget
+- Row & Column
+- ListView
+- ListView.builder()
+- GridView.builder()
+- Stack Widget
+- MaterialApp
+- Scaffold
+- StatefulWidget
+- Widget Tree Structure
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## 🚀 Features Implemented
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### 1. Container Widget
+- Added text inside a container
+- Used padding, alignment, height, width, and decoration
+
+### 2. Row & Column
+- Learned horizontal and vertical widget arrangement
+
+### 3. ListView Widget
+- Created a scrollable list using ListTile
+
+### 4. ListView.builder()
+- Dynamically generated list items using arrays
+
+### 5. GridView.builder()
+- Created grid layouts dynamically
+
+### 6. Stack Widget
+- Implemented overlapping widgets using Stack
+
+### 7. Stateful Widget
+- Learned state management using initState()
+
+---
+
+## 🛠 Technologies Used
+- Flutter
+- Dart
+- Android Studio / VS Code
+
+---
+
+## 📂 Project Structure
+
+```bash
+lib/
+ └── main.dart
